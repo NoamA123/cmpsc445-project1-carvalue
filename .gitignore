@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+.browser_profile/
+.ipynb_checkpoints/
