@@ -40,9 +40,8 @@ playwright install chromium
 
 ### MSRP
 
-`data/msrp.csv` holds one row per make/model/year. Use the **base-trim MSRP excluding destination**
-for consistency, and record where each number came from in the `source` column (manufacturer press
-release, Edmunds, KBB, etc.).
+`data/msrp.csv` holds one row per make/model/year. I used the **base-trim MSRP excluding destination**
+for consistency. Source was Cars.com.
 
 ## Layout
 
